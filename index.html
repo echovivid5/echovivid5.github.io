@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www.168.com点击进入_168网址导航入口_168商家服务平台</title>
+<meta name="description" content="www.168.com点击进入是华信汇通旗下综合性网址导航与商家服务平台，提供商户专区、网址导航、生活资讯与品牌服务，一站式直达 www.168.com 点击进入入口。">
+<meta name="keywords" content="www.168.com点击进入,168网址导航,168商家服务平台">
+<meta name="author" content="华信汇通网络科技">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.168.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "华信汇通 · www.168.com点击进入",
+  "alternateName": "168网址导航",
+  "url": "https://www.168.com/",
+  "description": "www.168.com点击进入是华信汇通打造的综合性网址导航与商家服务平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "华信汇通网络科技",
+    "url": "https://www.168.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1254a8;
+    --brand-2:#1a73d1;
+    --brand-soft:#e8f1fc;
+    --accent:#f0a02a;
+    --ink:#15243a;
+    --ink-2:#3d5773;
+    --muted:#6b7f96;
+    --line:#dce6f2;
+    --bg:#f6f9fd;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(18,84,168,.08);
+    --shadow-lg:0 16px 40px rgba(18,84,168,.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw + 11px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-2);text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;
+  }
+  ::selection{background:var(--brand);color:#fff;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* 顶部工具条 */
+  .topbar{
+    background:var(--ink);color:#c8d8ea;font-size:.8rem;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:.45rem 0;flex-wrap:wrap;}
+  .topbar a{color:#c8d8ea;}
+  .topbar a:hover{color:#fff;}
+  .topbar .dot{color:var(--accent);}
+
+  /* 导航 */
+  header.nav{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;letter-spacing:.02em;color:var(--ink);}
+  .brand:hover{text-decoration:none;color:var(--brand);}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(18,84,168,.3);
+  }
+  .brand small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.14em;}
+  nav.menu{margin-left:auto;}
+  nav.menu ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+  nav.menu a{
+    display:block;padding:.5rem .8rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.menu a:hover,nav.menu a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+  .nav-cta{
+    background:var(--brand);color:#fff !important;border-radius:9px;padding:.55rem 1rem !important;font-weight:600;
+    box-shadow:0 6px 16px rgba(18,84,168,.25);transition:transform .2s,background .2s;
+  }
+  .nav-cta:hover{background:var(--brand-2) !important;transform:translateY(-1px);text-decoration:none;}
+  .burger{
+    display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+    border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 380px at 82% -10%,rgba(26,115,209,.22),transparent 70%),
+      radial-gradient(700px 340px at 6% 110%,rgba(240,160,42,.16),transparent 70%),
+      linear-gradient(160deg,#0e3d7d,#1254a8 58%,#16509b);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+    background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0;opacity:.12;
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.9rem;position:relative;z-index:2;}
+  .hero .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+    padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+  }
+  .hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block;}
+  .hero h1{
+    font-size:clamp(1.7rem,3.2vw,2.65rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:#ffd489;}
+  .hero p.lead{margin:0 0 1.6rem;color:#d5e5f7;font-size:1rem;max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border:none;cursor:pointer;font:inherit;font-weight:600;
+    padding:.8rem 1.5rem;border-radius:11px;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:var(--accent);color:#26160a;box-shadow:0 10px 22px rgba(240,160,42,.35);}
+  .btn-primary:hover{background:#ffb544;transform:translateY(-2px);text-decoration:none;color:#26160a;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .hero-metrics{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+  .hero-metrics b{display:block;font-size:1.5rem;line-height:1.2;color:#ffd489;}
+  .hero-metrics span{font-size:.8rem;color:#bed4ee;letter-spacing:.04em;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:.95rem;margin:0 0 .9rem;color:#dceafb;font-weight:600;letter-spacing:.06em;}
+  .quick-links{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;list-style:none;margin:0;padding:0;}
+  .quick-links a{
+    display:flex;align-items:center;justify-content:space-between;gap:.4rem;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);
+    color:#eef6ff;padding:.6rem .7rem;border-radius:9px;font-size:.84rem;transition:.2s;
+  }
+  .quick-links a:hover{background:#fff;color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+  .quick-links a::after{content:"›";opacity:.6;}
+
+  /* 通用 section */
+  section{padding:3.6rem 0;}
+  section.alt{background:#fff;border-block:1px solid var(--line);}
+  .sec-head{max-width:44rem;margin-bottom:2.2rem;}
+  .sec-head .tag{
+    color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:.18em;display:inline-block;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.3rem,2vw,1.75rem);margin:0 0 .7rem;line-height:1.35;}
+  .sec-head p{margin:0;color:var(--muted);}
+
+  /* 搜索筛选 */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+  .search-box{position:relative;flex:1 1 260px;max-width:380px;}
+  .search-box input{
+    width:100%;font:inherit;padding:.7rem 2.6rem .7rem 2.5rem;border-radius:11px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#9aabbf;}
+  .search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem;}
+  .search-box .clear{
+    position:absolute;right:.5rem;top:50%;transform:translateY(-50%);border:none;background:transparent;
+    cursor:pointer;color:var(--muted);font-size:1rem;padding:.2rem .4rem;border-radius:6px;display:none;
+  }
+  .search-box .clear:hover{background:var(--brand-soft);color:var(--brand);}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font:inherit;
+    font-size:.84rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(18,84,168,.25);}
+  .search-hint{font-size:.82rem;color:var(--muted);margin:0 0 1.2rem;}
+  .search-hint b{color:var(--brand);}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd3ef;}
+  .card .kicker{font-size:.74rem;font-weight:700;letter-spacing:.14em;color:var(--brand);}
+  .card h3{margin:0;font-size:1.06rem;line-height:1.45;}
+  .card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+  .card .meta{margin-top:auto;padding-top:.6rem;font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;border-top:1px dashed var(--line);}
+  .card.is-hidden{display:none;}
+
+  /* 分类标签列表 */
+  .cat-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem;list-style:none;margin:0;padding:0;}
+  .cat-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+    display:flex;justify-content:space-between;align-items:center;gap:.6rem;transition:.2s;
+  }
+  .cat-list li:hover{border-color:var(--brand-2);background:var(--brand-soft);}
+  .cat-list strong{font-size:.95rem;}
+  .cat-list em{font-style:normal;color:var(--muted);font-size:.8rem;}
+
+  /* 关于 / 双栏 */
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:start;}
+  .about-grid p{color:var(--ink-2);}
+  .fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem;}
+  .fact-list li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-2);}
+  .fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;flex:none;}
+  .stat-box{
+    background:linear-gradient(150deg,#0f4384,#1560b8);color:#fff;border-radius:var(--radius);
+    padding:1.6rem;box-shadow:var(--shadow-lg);
+  }
+  .stat-box h3{margin:0 0 1rem;font-size:1.05rem;color:#ffd489;}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;}
+  .stat-grid b{display:block;font-size:1.45rem;line-height:1.2;}
+  .stat-grid span{font-size:.78rem;color:#c3d8f0;}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:60rem;}
+  details.faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details.faq-item[open]{border-color:var(--brand-2);box-shadow:var(--shadow);}
+  details.faq-item summary{
+    cursor:pointer;list-style:none;padding:.95rem 1.15rem;font-weight:600;font-size:.97rem;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  details.faq-item summary::-webkit-details-marker{display:none;}
+  details.faq-item summary::after{
+    content:"+";color:var(--brand);font-size:1.25rem;font-weight:400;transition:transform .2s;line-height:1;
+  }
+  details.faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-body{padding:0 1.15rem .95rem;color:var(--ink-2);font-size:.92rem;}
+
+  /* 资讯列表 */
+  .news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+  .news-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+    display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.2s;
+  }
+  .news-list li:hover{border-color:#bcd3ef;transform:translateX(3px);}
+  .news-list .date{
+    font-size:.78rem;color:var(--brand);font-weight:700;background:var(--brand-soft);
+    border-radius:8px;padding:.35rem .6rem;white-space:nowrap;text-align:center;
+  }
+  .news-list h3{margin:0;font-size:.96rem;font-weight:600;}
+  .news-list p{margin:.15rem 0 0;font-size:.85rem;color:var(--muted);}
+  .likes{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;cursor:pointer;
+    font:inherit;font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;white-space:nowrap;
+  }
+  .likes:hover{border-color:var(--accent);color:#a4620a;}
+  .likes.on{background:#fff4e2;border-color:var(--accent);color:#a4620a;font-weight:700;}
+
+  /* 行动区 */
+  .cta-band{
+    background:linear-gradient(115deg,#0d3a76,#1560b8 70%,#1d74d6);color:#fff;border-radius:18px;
+    padding:2.6rem 2rem;display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow-lg);
+  }
+  .cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2vw,1.55rem);}
+  .cta-band p{margin:0;color:#cbdef4;font-size:.92rem;max-width:40em;}
+  .cta-band .hero-actions{margin:0;}
+
+  /* 页脚 */
+  footer{background:#0f2036;color:#a9bfd8;padding:3rem 0 1.4rem;font-size:.88rem;}
+  footer h3{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+  footer a{color:#a9bfd8;}
+  footer a:hover{color:#fff;}
+  .foot-brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+  .foot-bottom{
+    margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f97b3;
+  }
+
+  /* Toast & 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.88rem;
+    box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+    opacity:0;pointer-events:none;transition:.25s;z-index:150;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem;}
+    .about-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;text-align:left;}
+  }
+  @media (max-width:820px){
+    nav.menu{
+      display:none;position:absolute;left:0;right:0;top:100%;margin:0;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);padding:.6rem .8rem 1rem;
+    }
+    nav.menu.open{display:block;}
+    nav.menu ul{flex-direction:column;gap:.2rem;}
+    nav.menu a{padding:.7rem .8rem;}
+    .nav-cta{display:inline-block;margin-top:.4rem;text-align:center;}
+    .burger{display:flex;}
+    .nav-inner{gap:.6rem;}
+    .topbar .wrap{justify-content:center;text-align:center;}
+  }
+  @media (max-width:640px){
+    section{padding:2.6rem 0;}
+    .hero-metrics{gap:1.3rem;}
+    .quick-links{grid-template-columns:1fr;}
+    .news-list li{grid-template-columns:1fr;gap:.5rem;}
+    .news-list .date{justify-self:start;}
+    .foot-grid{grid-template-columns:1fr;}
+    .cta-band{padding:2rem 1.3rem;}
+    .card{padding:1.15rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot">●</span> 华信汇通 · 网址导航与商家服务平台</span>
+    <span>服务时间 09:00–21:00 &nbsp;|&nbsp; <a href="#contact">联系客服</a></span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="华信汇通 首页">
+      <span class="logo-mark" aria-hidden="true">168</span>
+      <span>华信汇通<small>www.168.com点击进入</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">导航入口</a></li>
+        <li><a href="#merchant">商户专区</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">立即进入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> 一站式网址导航 · 商家直达</span>
+        <h1>www.168.com点击进入</h1>
+        <p class="lead">华信汇通把分散的网址、商户与生活服务信息归拢到一处。通过 www.168.com点击进入，用户可以快速找到常用导航分类、商户服务入口与本地生活资讯，商户也能获得清晰、可信的展示位置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">浏览导航分类</a>
+          <a class="btn btn-ghost" href="#merchant">查看商户专区</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-metrics">
+          <div><b>36+</b><span>导航分类整理</span></div>
+          <div><b>1200+</b><span>商户服务信息</span></div>
+          <div><b>9:00–21:00</b><span>人工客服在线</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="热门入口快捷导航">
+        <h2>热门入口快捷导航</h2>
+        <ul class="quick-links">
+          <li><a href="#merchant">商户注册入口</a></li>
+          <li><a href="#news">行业资讯速览</a></li>
+          <li><a href="#guide">导航分类总览</a></li>
+          <li><a href="#about">平台服务说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#contact">联系客服通道</a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 导航分类 + 搜索筛选 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NAVIGATION</span>
+        <h2>导航分类总览，点击即达</h2>
+        <p>www.168.com点击进入的价值在于“少走弯路”。我们把常用网址按使用场景整理为若干分类，输入关键词或点选标签即可筛选，帮助你在最短时间内定位到需要的入口。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索分类，如：商户、工具、生活" aria-label="搜索导航分类">
+          <button class="clear" id="clearSearch" type="button" aria-label="清除搜索">✕</button>
+        </div>
+        <div class="chips" role="group" aria-label="分类标签筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="商户" type="button">商户服务</button>
+          <button class="chip" data-cat="生活" type="button">生活资讯</button>
+          <button class="chip" data-cat="工具" type="button">工具效率</button>
+          <button class="chip" data-cat="效率" type="button">办公效率</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint">当前展示 <b>全部</b> 分类，共 6 个导航入口。</p>
+
+      <div class="grid" id="guideGrid">
+        <article class="card" data-cat="商户">
+          <span class="kicker">商户服务</span>
+          <h3>商户注册与认证入口</h3>
+          <p>提供商户资料提交、资质核验与展示位申请的一站式入口，适合本地门店、连锁品牌与服务商使用。</p>
+          <div class="meta"><span>审核约 1–3 个工作日</span><span>支持在线提交</span></div>
+        </article>
+        <article class="card" data-cat="生活">
+          <span class="kicker">生活资讯</span>
+          <h3>本地生活信息聚合</h3>
+          <p>汇集餐饮、出行、便民服务等生活信息，按城市与场景归类，方便居民快速获取实用资讯。</p>
+          <div class="meta"><span>每日更新</span><span>覆盖多城市</span></div>
+        </article>
+        <article class="card" data-cat="工具">
+          <span class="kicker">工具效率</span>
+          <h3>常用工具快捷导航</h3>
+          <p>整理查询、转换、提醒等轻量工具入口，减少反复记忆网址的时间成本，提升日常使用效率。</p>
+          <div class="meta"><span>轻量直达</span><span>无需安装</span></div>
+        </article>
+        <article class="card" data-cat="商户">
+          <span class="kicker">商户服务</span>
+          <h3>商户展示位管理</h3>
+          <p>商户可以维护展示标题、简介与服务标签，随时查看展示状态，让用户在导航中更快识别门店特点。</p>
+          <div class="meta"><span>自助维护</span><span>状态可视</span></div>
+        </article>
+        <article class="card" data-cat="效率">
+          <span class="kicker">办公效率</span>
+          <h3>企业效率工作区</h3>
+          <p>面向中小团队的日常协作入口集合，包含信息整理、日程提醒与资料归集等常见场景。</p>
+          <div class="meta"><span>团队适用</span><span>多端可用</span></div>
+        </article>
+        <article class="card" data-cat="生活">
+          <span class="kicker">生活资讯</span>
+          <h3>城市便民服务速查</h3>
+          <p>按城市整理便民服务信息与办事指引，为 www.168.com点击进入 的用户提供清晰的操作路径。</p>
+          <div class="meta"><span>按城市查看</span><span>信息持续补充</span></div>
+        </article>
+      </div>
+
+      <ul class="cat-list" style="margin-top:1.8rem;">
+        <li><strong>商户服务</strong><span><em>注册 · 认证 · 展示管理</em></span></li>
+        <li><strong>生活资讯</strong><span><em>餐饮 · 出行 · 便民</em></span></li>
+        <li><strong>工具效率</strong><span><em>查询 · 转换 · 提醒</em></span></li>
+        <li><strong>办公效率</strong><span><em>协作 · 日程 · 资料</em></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 商户专区 -->
+  <section id="merchant" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MERCHANT</span>
+        <h2>商户专区：让好门店被更多人看到</h2>
+        <p>商户专区的核心不是堆砌信息，而是让用户在导航中一眼判断“这家店是否适合我”。我们看到，清晰的服务标签、稳定的展示位置与透明的说明，往往比大段宣传语更有效。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="kicker">入驻流程</span>
+          <h3>四步完成商户登记</h3>
+          <p>填写基础信息、提交资质材料、等待人工核验、上线展示。流程全程可在页面内查看进度，避免反复沟通。</p>
+          <div class="meta"><span>步骤清晰</span><span>进度可查</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">展示规范</span>
+          <h3>信息真实优先</h3>
+          <p>商户名称、服务内容与联系方式需与实际经营一致。规范展示能减少用户误判，也能让平台整体体验更可信。</p>
+          <div class="meta"><span>真实信息</span><span>持续复核</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">用户视角</span>
+          <h3>服务标签要好读</h3>
+          <p>用短词描述核心服务，比如“上门维修”“当日配送”“预约制”，用户在浏览列表时能快速完成筛选。</p>
+          <div class="meta"><span>短标签</span><span>易筛选</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">权益说明</span>
+          <h3>展示与反馈同步</h3>
+          <p>商户可查看展示状态与用户反馈渠道，针对常见问题调整介绍文案与服务说明，形成持续优化的闭环。</p>
+          <div class="meta"><span>反馈可追踪</span><span>定期回访</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">区域覆盖</span>
+          <h3>按城市分组展示</h3>
+          <p>同一服务在��同城市可能存在差异，因此商户信息按城市分组呈现，用户可先选城市再看门店。</p>
+          <div class="meta"><span>城市分组</span><span>就近查看</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">服务支持</span>
+          <h3>新手也有指引</h3>
+          <p>针对首次使用 www.168.com点击进入 的商户，平台准备了登记指引与常见问题说明，减少上手门槛。</p>
+          <div class="meta"><span>图文指引</span><span>客服协助</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT US</span>
+        <h2>关于华信汇通与 www.168.com点击进入</h2>
+        <p>华信汇通是一家专注于网址导航与商家信息服务的技术团队，我们希望把“找入口”这件小事做得足够顺畅。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>网址导航看似简单，实际需要长期维护分类、更新失效链接、校验商户信息。团队把这项工作当作产品的一部分：每一个分类是否合逻辑、每一条描述是否准确，都会直接影响用户对 www.168.com点击进入 的信任度。</p>
+          <p>平台服务覆盖商户登记、导航分类、生活资讯与企业效率工具入口等场景。我们倾向于用克制的设计语言、清晰的层级和稳定的访问速度，让用户把注意力放在“要办的事”上，而不是页面上。</p>
+          <p>2026 年，平台将重点放在信息核验与移动端体验优化上：简化表单、明确提示、减少无效跳转，并在关键位置保留人工客服入口，方便不熟悉线上流程的用户获得帮助。</p>
+          <ul class="fact-list">
+            <li>分类定期复核，失效入口及时下架并标注原因。</li>
+            <li>商户信息按城市分组，减少跨区域误判。</li>
+            <li>移动端优先设计，小屏也能完整浏览与提交。</li>
+            <li>重要操作均有提示反馈，减少误操作带来的困扰。</li>
+          </ul>
+        </div>
+        <aside class="stat-box" aria-label="平台运营数据">
+          <h3>平台运营概览</h3>
+          <div class="stat-grid">
+            <div><b>36+</b><span>导航分类</span></div>
+            <div><b>1200+</b><span>商户信息</span></div>
+            <div><b>21</b><span>覆盖城市</span></div>
+            <div><b>4.7</b><span>用户满意度（5 分制）</span></div>
+            <div><b>09:00</b><span>每日服务开始</span></div>
+            <div><b>1–3</b><span>商户审核工作日</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">INSIGHTS</span>
+        <h2>行业资讯与使用观察</h2>
+        <p>围绕网址导航、商户展示与日常使用场景，我们整理了一些平台观察与经验，供用户和商户参考。</p>
+      </div>
+      <ul class="news-list" id="newsList">
+        <li>
+          <span class="date">12月3日</span>
+          <div><h3>网址导航为什么依然有价值</h3><p>搜索成本上升后，用户更愿意回到结构清晰的分类入口，直接点击进入目标页面。</p></div>
+          <button class="likes" type="button" data-count="126" aria-pressed="false">👍 <span>126</span></button>
+        </li>
+        <li>
+          <span class="date">11月28日</span>
+          <div><h3>商户展示信息的三条实用原则</h3><p>短描述、真服务、可联系，是商户信息被用户理解与采用的三个基本前提。</p></div>
+          <button class="likes" type="button" data-count="98" aria-pressed="false">👍 <span>98</span></button>
+        </li>
+        <li>
+          <span class="date">11月20日</span>
+          <div><h3>移动端访问占比持续提升</h3><p>小屏幕下更短的页面路径与更大的可点击区域，直接影响用户是否愿意完成一次点击进入。</p></div>
+          <button class="likes" type="button" data-count="143" aria-pressed="false">👍 <span>143</span></button>
+        </li>
+        <li>
+          <span class="date">11月11日</span>
+          <div><h3>按城市分组的导航更贴近真实需求</h3><p>同一服务在不同城市的可用性不同，先选城市再筛选服务，能显著减少无效浏览。</p></div>
+          <button class="likes" type="button" data-count="76" aria-pressed="false">👍 <span>76</span></button>
+        </li>
+        <li>
+          <span class="date">10月30日</span>
+          <div><h3>人工客服入口仍是导航站的关键一环</h3><p>对于不熟悉线上流程的用户，一个显眼可找的客服入口，往往能挽回一次失败操作。</p></div>
+          <button class="likes" type="button" data-count="65" aria-pressed="false">👍 <span>65</span></button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于 www.168.com点击进入 的访问、商户登记与信息维护，以下问题被问得最多。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>www.168.com点击进入 提供哪些服务？</summary>
+          <div class="faq-body">平台提供导航分类整理、商户信息展示、生活资讯聚合与工具入口汇总等服务。用户可通过分类或搜索快速定位目标入口，商户可提交登记信息后进入展示流程。</div>
+        </details>
+        <details class="faq-item">
+          <summary>商户登记需要准备什么材料？</summary>
+          <div class="faq-body">通常需要门店名称、经营地址、服务内容说明与有效联系方式；涉及特定行业的商户，还需提供相应资质材料。材料齐全后审核一般需要 1–3 个工作日。</div>
+        </details>
+        <details class="faq-item">
+          <summary>发现导航链接失效怎么办？</summary>
+          <div class="faq-body">可在页面底部联系客服，提供分类名称与链接描述。平台会核实情况，失效入口将及时下架并在分类中进行替换，避免影响其他用户访问。</div>
+        </details>
+        <details class="faq-item">
+          <summary>商户信息可以自行修改吗？</summary>
+          <div class="faq-body">可以。商户在维护入口中更新服务标签与简介后提交，平台会进行内容复核。涉及经营范围的重大变更，可能需要补充资质说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>平台是否收取展示费用？</summary>
+          <div class="faq-body">基础登记与信息展示不收取费用；部分位置性展示与增值服务会根据实际规则说明。任何收费项目都会在开通前明确告知，不会默认勾选。</div>
+        </details>
+        <details class="faq-item">
+          <summary>手机访问体验是否完整？</summary>
+          <div class="faq-body">页面采用移动端优先的响应式设计，小屏下导航可折叠、卡片自动堆叠，搜索与筛选功能完整可用，方便在外出场景中快速完成点击进入。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就从 www.168.com点击进入 开始</h2>
+          <p>无论是查找导航分类、了解商户信息，还是提交自己的门店资料，都可以从这一页出发。遇到问题，欢迎随时联系客服获得帮助。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">进入导航分类</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark" aria-hidden="true">168</span> 华信汇通</div>
+        <p style="margin:0 0 .8rem;max-width:24em;">专注网址导航与商家信息服务，让 www.168.com点击进入 成为清晰、可信的入口。</p>
+        <p style="margin:0;font-size:.8rem;color:#7f97b3;">服务时间：每日 09:00–21:00</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#guide">导航分类</a></li>
+          <li><a href="#merchant">商户专区</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台服务</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#merchant">商户登记</a></li>
+          <li><a href="#contact">联系客服</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#about">信息核验说明</a></li>
+          <li><a href="#faq">展示规则</a></li>
+          <li><a href="#faq">费用与权益</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 华信汇通网络科技 · www.168.com点击进入</span>
+      <span>页面信息以实际展示为准 · 关键词：www.168.com点击进入</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 820){
+          menu.classList.remove('open');
+          burger.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      }else{
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var hint = document.getElementById('searchHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid .card'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (input ? input.value : '').trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = activeCat === 'all' || cat === activeCat;
+      var matchText = q === '' || text.indexOf(q.toLowerCase()) !== -1 || cat.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.classList.toggle('is-hidden', !show);
+      if(show) shown++;
+    });
+    if(clearBtn) clearBtn.style.display = q ? 'block' : 'none';
+    if(hint){
+      var label = activeCat === 'all' ? '全部' : activeCat;
+      hint.innerHTML = '当前展示 <b>' + label + '</b> 分类' + (q ? '，搜索“' + escapeHtml(q) + '”' : '') + '，共 ' + shown + ' 个导航入口。';
+    }
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  if(input){
+    input.addEventListener('input', applyFilter);
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      if(input){ input.value = ''; input.focus(); }
+      applyFilter();
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.likes').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var span = btn.querySelector('span');
+    var on = false;
+    if(span) span.textContent = base;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(span) span.textContent = on ? (base + 1) : base;
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 卡片悬停动效已由 CSS 实现；这里补充键盘焦点提示 */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.setAttribute('tabindex','0');
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        showToast('可使用页内导航快速进入相关分类');
+      }
+    });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
